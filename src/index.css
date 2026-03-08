@@ -15,8 +15,8 @@
     --popover: 40 8% 94%;
     --popover-foreground: 220 50% 15%;
 
-    --primary: 38 72% 48%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 33 38% 76%;
+    --primary-foreground: 220 50% 15%;
 
     --secondary: 40 8% 91%;
     --secondary-foreground: 220 45% 18%;
@@ -24,33 +24,33 @@
     --muted: 40 6% 89%;
     --muted-foreground: 220 15% 45%;
 
-    --accent: 38 65% 42%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 33 30% 68%;
+    --accent-foreground: 220 50% 15%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 220 12% 88%;
     --input: 220 12% 88%;
-    --ring: 38 72% 48%;
+    --ring: 33 38% 76%;
 
     --radius: 0.75rem;
 
-    --gold: 38 72% 48%;
-    --gold-light: 40 78% 62%;
-    --gold-dark: 38 68% 32%;
+    --gold: 33 38% 76%;
+    --gold-light: 33 42% 84%;
+    --gold-dark: 33 32% 62%;
     --navy: 220 55% 18%;
     --navy-light: 220 40% 28%;
     --navy-lighter: 220 30% 38%;
 
     --sidebar-background: 40 8% 94%;
     --sidebar-foreground: 220 50% 15%;
-    --sidebar-primary: 38 72% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-primary: 33 38% 76%;
+    --sidebar-primary-foreground: 220 50% 15%;
     --sidebar-accent: 40 8% 91%;
     --sidebar-accent-foreground: 220 45% 18%;
     --sidebar-border: 220 12% 88%;
-    --sidebar-ring: 38 72% 48%;
+    --sidebar-ring: 33 38% 76%;
   }
 }
 
@@ -71,11 +71,11 @@
 @layer utilities {
   .text-gradient-gold {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(40 80% 65%), hsl(40 75% 50%), hsl(40 70% 35%));
+    background-image: linear-gradient(135deg, hsl(33 42% 84%), hsl(33 38% 76%), hsl(33 32% 62%));
   }
 
   .bg-gradient-gold {
-    background-image: linear-gradient(135deg, hsl(40 80% 65%), hsl(40 75% 50%));
+    background-image: linear-gradient(135deg, hsl(33 42% 84%), hsl(33 38% 76%));
   }
 
   .bg-gradient-navy {
@@ -83,14 +83,14 @@
   }
 
   .border-gold {
-    border-color: hsl(40 75% 50% / 0.3);
+    border-color: hsl(33 38% 76% / 0.3);
   }
 
   .glow-gold {
-    box-shadow: 0 0 40px hsl(40 75% 50% / 0.15), 0 0 80px hsl(40 75% 50% / 0.05);
+    box-shadow: 0 0 40px hsl(33 38% 76% / 0.15), 0 0 80px hsl(33 38% 76% / 0.05);
   }
 
   .line-gold {
-    background: linear-gradient(90deg, transparent, hsl(40 75% 50% / 0.5), transparent);
+    background: linear-gradient(90deg, transparent, hsl(33 38% 76% / 0.5), transparent);
   }
 }
