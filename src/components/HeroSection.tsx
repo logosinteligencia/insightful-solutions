@@ -11,14 +11,6 @@ const HeroSection = () => {
       <div className="absolute bottom-1/4 right-1/4 w-72 h-72 rounded-full bg-primary/5 blur-[100px]" />
 
       <div className="container relative z-10 mx-auto px-4 pt-20 flex flex-col items-center text-center">
-        <motion.img
-          src={logoFull}
-          alt="LOGOS Inteligência de Negócios"
-          className="w-full max-w-lg mb-8 rounded-2xl"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-        />
 
         <motion.h1
           className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight"
