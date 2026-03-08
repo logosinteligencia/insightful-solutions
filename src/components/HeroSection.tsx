@@ -48,7 +48,7 @@ const HeroSection = () => {
         >
           <a
             href="#contato"
-            className="bg-gradient-gold text-white px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity text-base"
+            className="bg-gradient-gold text-navy px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity text-base"
           >
             Agende uma Consultoria Gratuita
           </a>
