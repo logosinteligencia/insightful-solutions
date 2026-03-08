@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.png";
+import logoFull from "@/assets/logo-full.jpg";
 
 const HeroSection = () => {
   return (
@@ -12,16 +12,16 @@ const HeroSection = () => {
 
       <div className="container relative z-10 mx-auto px-4 pt-20 flex flex-col items-center text-center">
         <motion.img
-          src={logoIcon}
+          src={logoFull}
           alt="LOGOS Inteligência de Negócios"
-          className="w-44 h-44 mb-8 object-contain drop-shadow-lg"
+          className="w-full max-w-lg mb-8 rounded-2xl"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         />
 
         <motion.h1
-          className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight text-navy"
+          className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -48,7 +48,7 @@ const HeroSection = () => {
         >
           <a
             href="#contato"
-            className="bg-gradient-gold text-navy px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity text-base"
+            className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity text-base"
           >
             Agende uma Consultoria Gratuita
           </a>
