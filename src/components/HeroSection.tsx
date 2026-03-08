@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.jpg";
+import logoIcon from "@/assets/logo-icon.png";
 
 const HeroSection = () => {
   return (
@@ -14,7 +14,7 @@ const HeroSection = () => {
         <motion.img
           src={logoIcon}
           alt="LOGOS Inteligência de Negócios"
-          className="w-40 h-40 mb-8 rounded-2xl object-cover shadow-lg"
+          className="w-44 h-44 mb-8 object-contain drop-shadow-lg"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
