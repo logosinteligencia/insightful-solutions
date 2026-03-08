@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
-import logoIcon from "@/assets/logo-icon.jpg";
+import logoIcon from "@/assets/logo-icon.png";
 
 const HeroSection = () => {
   return (
