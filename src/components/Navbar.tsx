@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoIcon from "@/assets/logo-icon.jpg";
+import logoIcon from "@/assets/logo-icon.png";
 
 const navLinks = [
   { label: "Início", href: "#inicio" },
