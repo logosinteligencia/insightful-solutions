@@ -1,19 +1,13 @@
 import { motion } from "framer-motion";
-import { ArrowDown } from "lucide-react";
-import logoFull from "@/assets/logo-full.jpg";
+import heroOffice from "@/assets/hero-office.jpg";
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background effects */}
-      <div className="absolute inset-0 bg-gradient-navy" />
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full bg-primary/5 blur-[120px]" />
-      <div className="absolute bottom-1/4 right-1/4 w-72 h-72 rounded-full bg-primary/5 blur-[100px]" />
-
+    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
       <div className="container relative z-10 mx-auto px-4 pt-20 flex flex-col items-center text-center">
 
         <motion.h1
-          className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight"
+          className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight text-foreground"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -46,21 +40,24 @@ const HeroSection = () => {
           </a>
           <a
             href="#portfolio"
-            className="border border-primary/30 text-primary px-8 py-3.5 rounded-lg font-medium hover:bg-primary/10 transition-colors text-base"
+            className="border border-border text-foreground px-8 py-3.5 rounded-lg font-medium hover:bg-muted transition-colors text-base"
           >
             Ver Portfólio
           </a>
         </motion.div>
 
-        <motion.a
-          href="#porque"
-          className="mt-20 text-muted-foreground animate-float"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1 }}
+        <motion.div
+          className="mt-16 w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.8 }}
         >
-          <ArrowDown size={24} />
-        </motion.a>
+          <img
+            src={heroOffice}
+            alt="Equipe analisando dashboards de Power BI em escritório moderno"
+            className="w-full h-auto object-cover"
+          />
+        </motion.div>
       </div>
     </section>
   );

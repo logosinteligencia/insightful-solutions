@@ -1,18 +1,16 @@
 import { motion } from "framer-motion";
-import { Phone, Mail } from "lucide-react";
+import { Phone } from "lucide-react";
 
 const CTASection = () => {
   return (
     <section id="contato" className="py-24 bg-card relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-primary/5 blur-[150px]" />
-
       <div className="container relative z-10 mx-auto px-4 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-2xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-2xl mx-auto text-foreground">
             Pronto para Transformar Seus Dados em{" "}
             <span className="text-gradient-gold">Decisões</span>?
           </h2>
@@ -35,7 +33,7 @@ const CTASection = () => {
 
           <div className="mt-12 flex flex-col sm:flex-row gap-6 justify-center items-center text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
-              <Phone size={16} className="text-primary" />
+              <Phone size={16} className="text-accent" />
               <span>(41) 99711-7276</span>
             </div>
           </div>
