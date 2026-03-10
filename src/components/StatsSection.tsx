@@ -8,12 +8,10 @@ const stats = [
 
 const StatsSection = () => {
   return (
-    <section className="py-20 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-navy" />
-      <div className="absolute inset-0 bg-primary/[0.03]" />
+    <section className="py-20 bg-foreground relative overflow-hidden">
       <div className="container relative z-10 mx-auto px-4">
         <motion.h2
-          className="text-center text-3xl sm:text-4xl font-display font-bold mb-16"
+          className="text-center text-3xl sm:text-4xl font-display font-bold mb-16 text-background"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -25,15 +23,15 @@ const StatsSection = () => {
           {stats.map((s, i) => (
             <motion.div
               key={s.label}
-              className="text-center p-8 rounded-xl border border-border bg-card/50 backdrop-blur-sm"
+              className="text-center p-8 rounded-xl border border-background/10"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.15 }}
             >
               <div className="text-5xl font-display font-bold text-gradient-gold mb-2">{s.value}</div>
-              <div className="text-lg font-semibold mb-1">{s.label}</div>
-              <p className="text-sm text-muted-foreground">{s.desc}</p>
+              <div className="text-lg font-semibold mb-1 text-background">{s.label}</div>
+              <p className="text-sm text-background/60">{s.desc}</p>
             </motion.div>
           ))}
         </div>
