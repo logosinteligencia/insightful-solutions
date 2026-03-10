@@ -1,10 +1,23 @@
 import { motion } from "framer-motion";
-import heroOffice from "@/assets/hero-office.jpg";
+import heroOffice from "@/assets/hero-office.png";
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background">
-      <div className="container relative z-10 mx-auto px-4 pt-20 flex flex-col items-center text-center">
+    <section id="inicio" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-background pt-20">
+      <div className="container relative z-10 mx-auto px-4 flex flex-col items-center text-center">
+
+        <motion.div
+          className="w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl mb-12"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+        >
+          <img
+            src={heroOffice}
+            alt="Equipe analisando dashboards de Power BI em escritório moderno"
+            className="w-full h-auto object-cover"
+          />
+        </motion.div>
 
         <motion.h1
           className="text-3xl sm:text-5xl lg:text-6xl font-display font-bold max-w-4xl leading-tight text-foreground"
@@ -44,19 +57,6 @@ const HeroSection = () => {
           >
             Ver Portfólio
           </a>
-        </motion.div>
-
-        <motion.div
-          className="mt-16 w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl"
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.8 }}
-        >
-          <img
-            src={heroOffice}
-            alt="Equipe analisando dashboards de Power BI em escritório moderno"
-            className="w-full h-auto object-cover"
-          />
         </motion.div>
       </div>
     </section>
