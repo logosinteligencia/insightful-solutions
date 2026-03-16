@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ShoppingCart, DollarSign, Settings, Megaphone, Users, HeartHandshake } from "lucide-react";
+import { ShoppingCart, DollarSign, Settings, Scale, ShieldCheck, Users, HeartHandshake } from "lucide-react";
 
 const solutions = [
   {
@@ -18,9 +18,14 @@ const solutions = [
     desc: "Gestão de estoque, eficiência produtiva, logística e KPIs operacionais.",
   },
   {
-    icon: Megaphone,
-    title: "Marketing",
-    desc: "ROI de campanhas, funil de aquisição, comportamento de clientes e performance de canais.",
+    icon: Scale,
+    title: "Jurídico",
+    desc: "Gestão de contratos, processos judiciais, prazos processuais e análise de riscos legais.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Compliance",
+    desc: "Monitoramento regulatório, gestão de riscos, auditorias e conformidade com normas.",
   },
   {
     icon: Users,
