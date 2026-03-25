@@ -30,10 +30,10 @@ const CTASection = () => {
               rel="noopener noreferrer"
               className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:opacity-90 transition-all shadow-[0_0_30px_hsl(var(--gold)/0.25)]"
             >
-              💬 Falar pelo WhatsApp
+              Falar pelo WhatsApp
             </a>
             <a
-              href="mailto:contato@logosinteligencianegocios.com.br"
+              href="mailto:lais@logosinteligencianegocios.com.br"
               className="border border-border text-foreground px-8 py-3.5 rounded-full font-medium hover:bg-muted transition-colors"
             >
               Enviar e-mail →

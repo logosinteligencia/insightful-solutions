@@ -17,14 +17,6 @@ const Footer = () => {
 
         <div className="flex gap-6">
           <a
-            href="https://logosinteligencianegocios.com.br"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-          >
-            Site
-          </a>
-          <a
             href="https://wa.me/5541997117276"
             target="_blank"
             rel="noopener noreferrer"
@@ -33,7 +25,7 @@ const Footer = () => {
             WhatsApp
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://linkedin.com/company/logosinteligencia"
             target="_blank"
             rel="noopener noreferrer"
             className="text-sm text-muted-foreground hover:text-foreground transition-colors"
