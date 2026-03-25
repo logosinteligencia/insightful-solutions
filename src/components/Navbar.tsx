@@ -17,8 +17,9 @@ const Navbar = () => {
       <div className="container mx-auto flex items-center justify-between h-16 px-4">
         <a href="#inicio" className="flex items-center gap-3">
           <img src={logoIcon} alt="LOGOS" className="h-10 w-10 rounded-lg object-cover" />
-          <span className="font-display text-xl font-extrabold tracking-wide">
-            LOGOS<span className="text-gradient-gold">.</span>
+          <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
+            <span className="text-foreground">LOGOS</span>{" "}
+            <span className="text-gradient-gold text-sm font-semibold">Inteligência de Negócios</span>
           </span>
         </a>
 
@@ -38,7 +39,7 @@ const Navbar = () => {
             rel="noopener noreferrer"
             className="bg-gradient-gold text-primary-foreground px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
           >
-            Falar com a Laís
+            Contato
           </a>
         </div>
 
@@ -73,7 +74,7 @@ const Navbar = () => {
                 onClick={() => setIsOpen(false)}
                 className="bg-gradient-gold text-primary-foreground px-5 py-2 rounded-full text-sm font-semibold text-center"
               >
-                Falar com a Laís
+                Contato
               </a>
             </div>
           </motion.div>
