@@ -6,8 +6,9 @@ const Footer = () => {
       <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2">
           <img src={logoIcon} alt="LOGOS" className="h-8 w-8 rounded-md object-cover" />
-          <span className="font-display font-extrabold text-lg">
-            LOGOS<span className="text-gradient-gold">.</span>
+          <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
+            <span className="text-foreground">LOGOS</span>{" "}
+            <span className="text-gradient-gold text-sm font-semibold">Inteligência de Negócios</span>
           </span>
         </a>
 
