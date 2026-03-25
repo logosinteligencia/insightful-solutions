@@ -1,27 +1,25 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import WhyBISection from "@/components/WhyBISection";
-import StatsSection from "@/components/StatsSection";
+import DoresSection from "@/components/DoresSection";
 import SolutionsSection from "@/components/SolutionsSection";
-import PortfolioSection from "@/components/PortfolioSection";
 import ProcessSection from "@/components/ProcessSection";
-import DifferentialsSection from "@/components/DifferentialsSection";
+import AboutSection from "@/components/AboutSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
       <HeroSection />
-      <WhyBISection />
-      <StatsSection />
+      <DoresSection />
       <SolutionsSection />
-      <PortfolioSection />
       <ProcessSection />
-      <DifferentialsSection />
+      <AboutSection />
       <CTASection />
       <Footer />
+      <WhatsAppFloat />
     </div>
   );
 };
