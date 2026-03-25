@@ -11,8 +11,8 @@ const HeroSection = () => {
   return (
     <section id="inicio" className="relative min-h-screen flex flex-col justify-center pt-20 pb-16 overflow-hidden">
       {/* Decorative gradients */}
-      <div className="absolute -top-48 -right-48 w-[700px] h-[700px] bg-[radial-gradient(circle,hsl(var(--gold)/0.1)_0%,transparent_70%)] pointer-events-none" />
-      <div className="absolute -bottom-24 -left-24 w-[500px] h-[500px] bg-[radial-gradient(circle,hsl(var(--gold-dark)/0.06)_0%,transparent_70%)] pointer-events-none" />
+      <div className="absolute -top-48 -right-48 w-[700px] h-[700px] bg-[radial-gradient(circle,hsl(var(--gold)/0.08)_0%,transparent_70%)] pointer-events-none" />
+      <div className="absolute -bottom-24 -left-24 w-[500px] h-[500px] bg-[radial-gradient(circle,hsl(220_35%_50%/0.06)_0%,transparent_70%)] pointer-events-none" />
 
       <div className="container relative z-10 mx-auto px-4 text-center">
         <motion.div
