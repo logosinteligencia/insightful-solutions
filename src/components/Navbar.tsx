@@ -39,7 +39,7 @@ const Navbar = () => {
             rel="noopener noreferrer"
             className="bg-gradient-gold text-primary-foreground px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
           >
-            Falar com a Laís
+            Contato
           </a>
         </div>
 
