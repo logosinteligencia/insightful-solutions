@@ -54,7 +54,7 @@ const AboutSection = () => {
               rel="noopener noreferrer"
               className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:opacity-90 transition-all inline-block"
             >
-              Conversar com a Laís →
+              Entrar em Contato →
             </a>
           </motion.div>
 
