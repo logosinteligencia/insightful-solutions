@@ -59,7 +59,7 @@ const AboutSection = () => {
           </motion.div>
 
           <motion.div
-            className="bg-secondary border border-border rounded-2xl p-10"
+            className="bg-card border border-border rounded-2xl p-10"
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -67,8 +67,8 @@ const AboutSection = () => {
             <div className="flex flex-col gap-6">
               {values.map((v) => (
                 <div key={v.title} className="flex gap-4 items-start">
-                  <div className="w-9 h-9 rounded-lg bg-navy/10 border border-navy/15 flex items-center justify-center flex-shrink-0">
-                    <v.icon className="text-navy" size={16} />
+                  <div className="w-9 h-9 rounded-lg bg-primary/10 border border-primary/15 flex items-center justify-center flex-shrink-0">
+                    <v.icon className="text-primary" size={16} />
                   </div>
                   <div>
                     <h4 className="font-display font-semibold text-sm mb-1">{v.title}</h4>

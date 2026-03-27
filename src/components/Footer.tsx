@@ -2,7 +2,7 @@ import logoIcon from "@/assets/logo-icon.jpg";
 
 const Footer = () => {
   return (
-    <footer className="py-8 border-t border-border bg-secondary">
+    <footer className="py-8 border-t border-border bg-card">
       <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2">
           <img src={logoIcon} alt="LOGOS" className="h-8 w-8 rounded-md object-cover" />
