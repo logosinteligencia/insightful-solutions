@@ -36,7 +36,7 @@ const dores = [
 
 const DoresSection = () => {
   return (
-    <section className="py-24 bg-secondary border-y border-border">
+    <section className="py-24 bg-card border-y border-border">
       <div className="container mx-auto px-4">
         <motion.div
           className="mb-14"
@@ -59,14 +59,14 @@ const DoresSection = () => {
           {dores.map((d, i) => (
             <motion.div
               key={d.title}
-              className="p-7 rounded-2xl bg-secondary border border-border hover:border-primary/30 hover:bg-primary/[0.03] transition-all group"
+              className="p-7 rounded-2xl bg-card border border-border hover:border-primary/30 hover:bg-primary/[0.03] transition-all group"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06 }}
             >
-              <div className="w-11 h-11 rounded-[10px] bg-navy/10 flex items-center justify-center mb-5">
-                <d.icon className="text-navy" size={20} />
+              <div className="w-11 h-11 rounded-[10px] bg-primary/10 flex items-center justify-center mb-5">
+                <d.icon className="text-primary" size={20} />
               </div>
               <h3 className="font-display font-bold text-base mb-2">{d.title}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">{d.desc}</p>
