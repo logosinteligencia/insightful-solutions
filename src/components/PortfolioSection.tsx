@@ -1,41 +1,61 @@
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, BarChart3, DollarSign, ShoppingCart, Users } from "lucide-react";
 
 const portfolioItems = [
-  { label: "Comercial", url: "https://app.powerbi.com/view?r=eyJrIjoiNjk1ZGUyOWUtZTk5Ny00ZTdlLWI0ZjctYmIzZjQ0ZmMwNmY2IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "DRE", url: "https://app.powerbi.com/view?r=eyJrIjoiMDM5YmY2N2MtZTM5MS00MjRlLWE5OTMtOTc1NzlmZDVkYTU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "Gestão de Vendas", url: "https://app.powerbi.com/view?r=eyJrIjoiNzljMjYyYTktYzRkYy00MjI2LWEwMzEtYzEyYTUzYjJmMjJmIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "People Analytics", url: "https://app.powerbi.com/view?r=eyJrIjoiYmRkMGYwMjItYzZkNC00NTc2LWIzYTUtM2FlZmQyZjQ4YjU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Comercial", icon: BarChart3, url: "https://app.powerbi.com/view?r=eyJrIjoiNjk1ZGUyOWUtZTk5Ny00ZTdlLWI0ZjctYmIzZjQ0ZmMwNmY2IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "DRE", icon: DollarSign, url: "https://app.powerbi.com/view?r=eyJrIjoiMDM5YmY2N2MtZTM5MS00MjRlLWE5OTMtOTc1NzlmZDVkYTU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Gestão de Vendas", icon: ShoppingCart, url: "https://app.powerbi.com/view?r=eyJrIjoiNzljMjYyYTktYzRkYy00MjI2LWEwMzEtYzEyYTUzYjJmMjJmIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "People Analytics", icon: Users, url: "https://app.powerbi.com/view?r=eyJrIjoiYmRkMGYwMjItYzZkNC00NTc2LWIzYTUtM2FlZmQyZjQ4YjU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
 ];
 
 const PortfolioSection = () => {
   return (
-    <section id="portfolio" className="py-12 border-y border-border bg-card">
+    <section id="portfolio" className="py-24 border-y border-border bg-card">
       <div className="container mx-auto px-4">
         <motion.div
-          className="flex flex-col sm:flex-row items-center gap-6 sm:gap-10"
-          initial={{ opacity: 0, y: 10 }}
+          className="mb-14"
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary whitespace-nowrap">
+          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
             Veja na prática
           </p>
-          <div className="flex flex-wrap justify-center gap-3">
-            {portfolioItems.map((item) => (
-              <a
+          <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">
+            Dashboards que já estão rodando
+          </h2>
+          <p className="mt-4 text-muted-foreground max-w-[540px] leading-relaxed">
+            Explore exemplos reais de painéis construídos para diferentes áreas de negócio.
+          </p>
+        </motion.div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {portfolioItems.map((item, i) => {
+            const Icon = item.icon;
+            return (
+              <motion.a
                 key={item.label}
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-border bg-background text-sm font-medium text-foreground hover:border-primary/30 hover:bg-primary/[0.04] transition-all group"
+                className="group relative p-8 rounded-2xl bg-background border border-border hover:border-primary/30 hover:shadow-lg transition-all flex flex-col items-center text-center gap-4"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
               >
-                {item.label}
-                <ExternalLink size={14} className="text-muted-foreground group-hover:text-primary transition-colors" />
-              </a>
-            ))}
-          </div>
-        </motion.div>
+                <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-t-2xl" />
+                <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/15 transition-colors">
+                  <Icon className="text-primary" size={24} />
+                </div>
+                <h3 className="font-display font-bold text-base">{item.label}</h3>
+                <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground group-hover:text-primary transition-colors">
+                  Abrir dashboard <ExternalLink size={12} />
+                </span>
+              </motion.a>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
