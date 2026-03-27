@@ -6,6 +6,7 @@ import logoIcon from "@/assets/logo-icon.jpg";
 const navLinks = [
   { label: "Serviços", href: "#solucoes" },
   { label: "Como funciona", href: "#processo" },
+  { label: "Portfólio", href: "#portfolio" },
   { label: "Sobre", href: "#sobre" },
 ];
 
