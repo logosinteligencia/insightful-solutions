@@ -13,7 +13,7 @@ const Footer = () => {
         </a>
 
         <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Logos Inteligência de Negócios · Curitiba, PR
+          © {new Date().getFullYear()} Logos Inteligência de Negócios
         </p>
 
         <div className="flex gap-6">
@@ -32,6 +32,14 @@ const Footer = () => {
             className="text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             LinkedIn
+          </a>
+          <a
+            href="https://www.instagram.com/logosinteligencia/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Instagram
           </a>
         </div>
       </div>
