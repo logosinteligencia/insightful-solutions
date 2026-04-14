@@ -5,6 +5,7 @@ import SolutionsSection from "@/components/SolutionsSection";
 import PortfolioSection from "@/components/PortfolioSection";
 import ProcessSection from "@/components/ProcessSection";
 import AboutSection from "@/components/AboutSection";
+import ProductsSection from "@/components/ProductsSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
@@ -19,6 +20,7 @@ const Index = () => {
       <PortfolioSection />
       <ProcessSection />
       <AboutSection />
+      <ProductsSection />
       <CTASection />
       <Footer />
       <WhatsAppFloat />
