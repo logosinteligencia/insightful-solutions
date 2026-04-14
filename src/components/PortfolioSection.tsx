@@ -1,11 +1,13 @@
 import { motion } from "framer-motion";
-import { ExternalLink, BarChart3, DollarSign, ShoppingCart, Users } from "lucide-react";
+import { ExternalLink, BarChart3, DollarSign, ShoppingCart, Users, Scale, TrendingUp } from "lucide-react";
 
 const portfolioItems = [
   { label: "Comercial", icon: BarChart3, url: "https://app.powerbi.com/view?r=eyJrIjoiY2M0MDYwNDItYjE4Mi00YTU4LThhYTUtMmIwZGRiMzA2NjFiIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "DRE", icon: DollarSign, url: "https://app.powerbi.com/view?r=eyJrIjoiMDM5YmY2N2MtZTM5MS00MjRlLWE5OTMtOTc1NzlmZDVkYTU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "Gestão de Vendas", icon: ShoppingCart, url: "https://app.powerbi.com/view?r=eyJrIjoiNzljMjYyYTktYzRkYy00MjI2LWEwMzEtYzEyYTUzYjJmMjJmIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
-  { label: "People Analytics", icon: Users, url: "https://app.powerbi.com/view?r=eyJrIjoiYmRkMGYwMjItYzZkNC00NTc2LWIzYTUtM2FlZmQyZjQ4YjU0IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "DRE", icon: DollarSign, url: "https://app.powerbi.com/view?r=eyJrIjoiNzdmODQxNmQtZjI1MC00ZGU5LThhOTktMDEyMTFlZWRkODQ5IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Gestão de Vendas", icon: ShoppingCart, url: "https://app.powerbi.com/view?r=eyJrIjoiMDU2YmIyZmItMmJlYy00NDE0LWExMTEtM2E1ZWU5MjQ1YzgyIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Gestão Jurídico", icon: Scale, url: "https://app.powerbi.com/view?r=eyJrIjoiZTAyMzllNDEtZTZlMy00MjBhLTkzOWEtYzFlZjRhY2U3ZTYwIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Performance Comercial", icon: TrendingUp, url: "https://app.powerbi.com/view?r=eyJrIjoiYjU2ODhhOWQtMjc5Zi00NGQyLWExOTItZWJhNmZkZjA1OGQ3IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "People Analytics", icon: Users, url: "https://app.powerbi.com/view?r=eyJrIjoiMjI3OWNmMWQtZjJiMC00YTVjLWE2OWYtZDIzNjE0NWVhMWYzIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
 ];
 
 const PortfolioSection = () => {
