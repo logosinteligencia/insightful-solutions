@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const CTASection = () => {
   return (
-    <section id="contato" className="py-28 relative overflow-hidden text-center">
+    <section id="contato" className="py-28 bg-[hsl(220_40%_97%)] relative overflow-hidden text-center">
       {/* Decorative glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-[radial-gradient(ellipse,hsl(var(--gold)/0.08)_0%,transparent_70%)] pointer-events-none" />
 
