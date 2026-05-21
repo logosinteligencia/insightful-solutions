@@ -20,8 +20,10 @@ const Navbar = () => {
         <a href="#inicio" className="flex items-center gap-3">
           <img src={logoIcon} alt="LOGOS" className="h-10 w-10 rounded-lg object-cover" />
           <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
-            <span className="text-foreground">LOGOS</span>{" "}
-            <span className="text-gradient-gold text-sm font-semibold">Inteligência de Negócios</span>
+            <span className="text-foreground">LOGOS</span>
+            <span className="hidden sm:inline text-gradient-gold text-sm font-semibold">
+              {" "}Inteligência de Negócios
+            </span>
           </span>
         </a>
 
