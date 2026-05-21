@@ -58,7 +58,8 @@ const HeroSection = () => {
             rel="noopener noreferrer"
             className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:opacity-90 transition-all shadow-[0_0_30px_hsl(var(--gold)/0.25)] hover:shadow-[0_0_40px_hsl(var(--gold)/0.4)] hover:-translate-y-px text-base"
           >
-            Quero uma consultoria gratuita
+            <span className="sm:hidden">Consultoria gratuita</span>
+            <span className="hidden sm:inline">Quero uma consultoria gratuita</span>
           </a>
           <a
             href="#solucoes"
