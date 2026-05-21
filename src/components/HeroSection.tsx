@@ -87,9 +87,8 @@ const HeroSection = () => {
                 <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
                   <Icon className="w-5 h-5 text-primary" />
                 </div>
-                <span className="text-3xl font-display font-extrabold text-foreground">
-                  {s.value.replace(/[+%]/g, "")}
-                  <span className="text-gradient-gold">{s.value.match(/[+%]/)?.[0]}</span>
+                <span className="text-gradient-gold text-3xl font-display font-extrabold">
+                  {s.value}
                 </span>
                 <div className="text-sm text-muted-foreground">{s.label}</div>
               </div>
