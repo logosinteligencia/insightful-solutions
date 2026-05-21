@@ -4,10 +4,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import logoIcon from "@/assets/logo-icon.jpg";
 
 const navLinks = [
+  { label: "Produtos", href: "#produtos" },
   { label: "Serviços", href: "#solucoes" },
   { label: "Como funciona", href: "#processo" },
   { label: "Portfólio", href: "#portfolio" },
-  { label: "Produtos", href: "#produtos" },
   { label: "Sobre", href: "#sobre" },
 ];
 
