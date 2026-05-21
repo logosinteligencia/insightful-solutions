@@ -34,7 +34,7 @@ const CTASection = () => {
             </a>
             <a
               href="mailto:lais@logosinteligencianegocios.com.br"
-              className="border border-border text-foreground px-8 py-3.5 rounded-full font-medium hover:bg-muted transition-colors"
+              className="border border-foreground/20 text-foreground px-8 py-3.5 rounded-full font-medium hover:bg-muted transition-colors"
             >
               Enviar e-mail →
             </a>
