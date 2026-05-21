@@ -62,10 +62,10 @@ const HeroSection = () => {
             <span className="hidden sm:inline">Quero uma consultoria gratuita</span>
           </a>
           <a
-            href="#solucoes"
+            href="#produtos"
             className="border border-border text-foreground px-8 py-3.5 rounded-full font-medium hover:bg-muted transition-colors text-base"
           >
-            Ver serviços →
+            Ver produtos →
           </a>
         </motion.div>
       </div>
