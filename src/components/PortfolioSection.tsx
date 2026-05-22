@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, BarChart3, DollarSign, ShoppingCart, Users, Scale, TrendingUp } from "lucide-react";
+import { ExternalLink, DollarSign, ShoppingCart, Users, Scale, TrendingUp } from "lucide-react";
 
 const portfolioItems = [
   { label: "DRE", icon: DollarSign, url: "https://app.powerbi.com/view?r=eyJrIjoiNzdmODQxNmQtZjI1MC00ZGU5LThhOTktMDEyMTFlZWRkODQ5IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
