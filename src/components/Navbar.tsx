@@ -18,7 +18,7 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-xl border-b border-border">
       <div className="container mx-auto flex items-center justify-between h-16 px-4">
         <a href="#inicio" className="flex items-center gap-3">
-          <img src={logoIcon} alt="LOGOS" className="h-10 w-10 rounded-lg object-cover" />
+          <img src={logoIcon} alt="Logos Inteligência de Negócios" className="h-10 w-10 rounded-lg object-cover" />
           <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
             <span className="text-foreground">LOGOS</span>
             <span className="hidden sm:inline text-gradient-gold text-sm font-semibold">
@@ -47,7 +47,7 @@ const Navbar = () => {
           </a>
         </div>
 
-        <button className="md:hidden text-foreground" onClick={() => setIsOpen(!isOpen)}>
+        <button className="md:hidden text-foreground" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? "Fechar menu" : "Abrir menu"}>
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
