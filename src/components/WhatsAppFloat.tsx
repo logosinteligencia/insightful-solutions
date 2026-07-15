@@ -4,7 +4,7 @@ const WhatsAppFloat = () => {
       href="https://wa.me/5541997117276"
       target="_blank"
       rel="noopener noreferrer"
-      title="WhatsApp"
+      aria-label="Falar pelo WhatsApp"
       className="fixed bottom-20 right-7 z-[200] w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:scale-110 hover:shadow-[0_6px_28px_rgba(37,211,102,0.5)] transition-all"
     >
       <svg viewBox="0 0 24 24" fill="white" className="w-7 h-7">
