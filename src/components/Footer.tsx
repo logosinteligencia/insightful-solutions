@@ -42,7 +42,7 @@ const Footer = () => {
             Instagram
           </a>
           <a
-            href="/politica-de-privacidade"
+            href="/politica-de-privacidade.html"
             className="text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             Política de Privacidade
