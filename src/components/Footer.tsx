@@ -16,7 +16,7 @@ const Footer = () => {
           © {new Date().getFullYear()} Logos Inteligência de Negócios
         </p>
 
-        <div className="flex gap-6">
+        <div className="flex flex-wrap justify-center gap-6">
           <a
             href="https://wa.me/5541997117276"
             target="_blank"
@@ -40,6 +40,12 @@ const Footer = () => {
             className="text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             Instagram
+          </a>
+          <a
+            href="/politica-de-privacidade"
+            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Política de Privacidade
           </a>
         </div>
       </div>
