@@ -15,6 +15,7 @@ const PrivacyPolicy = () => {
         <meta property="og:type" content="website" />
         <meta name="robots" content="index, follow" />
       </Helmet>
+      <Navbar />
       <main className="min-h-screen bg-background">
         <div className="pt-24 pb-16">
           <div className="container mx-auto px-4 max-w-4xl">
