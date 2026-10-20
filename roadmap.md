@@ -1,3 +1,3 @@
-- [ ] Aplicar nova marca, cores e fontes em todas as seções e na política de privacidade.
-- [ ] Substituir logos e favicon pelos arquivos enviados.
-- [ ] Verificar navegação, links e apresentação em computador e celular.
+- [x] Aplicar nova marca, cores e fontes em todas as seções e na política de privacidade.
+- [x] Substituir logos e favicon pelos arquivos enviados.
+- [x] Verificar navegação, links e apresentação em computador e celular.
