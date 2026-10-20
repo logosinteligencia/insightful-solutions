@@ -1,67 +1,80 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 220 20% 99%;
-    --foreground: 220 30% 10%;
+    --background: 0 0% 100%;
+    --foreground: 204 41.176% 13.333%;
 
-    --card: 220 25% 93%;
-    --card-foreground: 220 30% 10%;
+    --card: 200 20% 96%;
+    --card-foreground: 204 41.176% 13.333%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 30% 10%;
+    --popover-foreground: 204 41.176% 13.333%;
 
-    --primary: 40 55% 48%;
+    --primary: 204 41.176% 13.333%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 25% 94%;
-    --secondary-foreground: 220 30% 18%;
+    --secondary: 200 20% 94%;
+    --secondary-foreground: 204 41.176% 13.333%;
 
-    --muted: 220 18% 92%;
-    --muted-foreground: 220 15% 42%;
+    --muted: 200 15% 92%;
+    --muted-foreground: 204 16% 38%;
 
-    --accent: 40 45% 45%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 23.607 54.867% 56.078%;
+    --accent-foreground: 204 41.176% 13.333%;
 
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 46% 49%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 20% 88%;
-    --input: 220 20% 88%;
-    --ring: 40 55% 48%;
+    --border: 200 16% 86%;
+    --input: 200 16% 86%;
+    --ring: 23.607 54.867% 56.078%;
 
-    --radius: 0.75rem;
+    --radius: 0.5rem;
 
-    --gold: 40 55% 48%;
-    --gold-light: 40 50% 62%;
-    --gold-dark: 40 50% 35%;
-    --navy: 220 35% 15%;
-    --navy-light: 220 30% 25%;
-    --navy-lighter: 220 20% 35%;
-    --navy-accent: 220 40% 92%;
+    --copper: 23.607 54.867% 56.078%;
+    --petroleum: 204 41.176% 13.333%;
+    --section-soft: 200 20% 97%;
+    --whatsapp: 142 70% 49%;
+    --on-dark: 0 0% 100%;
+    --on-dark-muted: 200 16% 78%;
+    --dark-border: 204 22% 29%;
+    --dark-muted: 204 30% 20%;
+    --shadow-whatsapp: 0 4px 20px hsl(var(--whatsapp) / 0.3);
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 220 30% 10%;
-    --sidebar-primary: 40 55% 48%;
+    --sidebar-foreground: 204 41.176% 13.333%;
+    --sidebar-primary: 204 41.176% 13.333%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 220 25% 94%;
-    --sidebar-accent-foreground: 220 30% 18%;
-    --sidebar-border: 220 20% 88%;
-    --sidebar-ring: 40 55% 48%;
+    --sidebar-accent: 200 20% 94%;
+    --sidebar-accent-foreground: 204 41.176% 13.333%;
+    --sidebar-border: 200 16% 86%;
+    --sidebar-ring: 23.607 54.867% 56.078%;
   }
 }
 
 @layer base {
   * {
     @apply border-border;
+    letter-spacing: 0;
   }
 
   body {
     @apply bg-background text-foreground font-body antialiased;
+  }
+
+  html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 5rem; }
+  body { font-variant-numeric: tabular-nums; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -70,36 +83,15 @@
 }
 
 @layer utilities {
-  .text-gradient-gold {
-    @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, hsl(40 50% 62%), hsl(40 55% 48%), hsl(40 50% 35%));
+  .brand-inverse {
+    --background: var(--petroleum);
+    --card: var(--petroleum);
+    --foreground: var(--on-dark);
+    --primary: var(--on-dark);
+    --primary-foreground: var(--petroleum);
+    --muted-foreground: var(--on-dark-muted);
+    --border: var(--dark-border);
+    --muted: var(--dark-muted);
   }
-
-  .bg-gradient-gold {
-    background-image: linear-gradient(135deg, hsl(40 50% 62%), hsl(40 55% 48%));
-  }
-
-  .bg-gradient-navy {
-    background-image: linear-gradient(180deg, hsl(220 35% 15%), hsl(220 30% 20%));
-  }
-
-  .bg-navy-subtle {
-    background-color: hsl(220 40% 92%);
-  }
-
-  .border-gold {
-    border-color: hsl(40 55% 48% / 0.3);
-  }
-
-  .border-navy {
-    border-color: hsl(220 30% 80%);
-  }
-
-  .glow-gold {
-    box-shadow: 0 0 40px hsl(40 55% 48% / 0.1), 0 0 80px hsl(40 55% 48% / 0.05);
-  }
-
-  .line-gold {
-    background: linear-gradient(90deg, transparent, hsl(40 55% 48% / 0.5), transparent);
-  }
+  .shadow-whatsapp { box-shadow: var(--shadow-whatsapp); }
 }

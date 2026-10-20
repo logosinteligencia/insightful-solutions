@@ -11,13 +11,18 @@
     <meta property="og:url" content="https://logosinteligencianegocios.com.br/politica-de-privacidade" />
     <meta property="og:type" content="website" />
     <meta name="robots" content="index, follow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
     <style>
       :root {
-        --navy: #0f172a;
-        --gold: #c5a56f;
-        --bg: #f5f7fa;
-        --text: #1e293b;
-        --muted: #64748b;
+        --petroleum: #142530;
+        --copper: #CC8252;
+        --bg: #FFFFFF;
+        --text: #142530;
+        --muted: #516570;
+        --border: #d6dfe3;
+        --inverse: #FFFFFF;
       }
       * { box-sizing: border-box; }
       body {
@@ -28,30 +33,34 @@
         line-height: 1.7;
       }
       header {
-        background: var(--navy);
+        background: var(--petroleum);
         padding: 1.25rem 1.5rem;
       }
       header a {
-        color: #fff;
+        color: var(--inverse);
         text-decoration: none;
-        font-family: 'Playfair Display', Georgia, serif;
-        font-weight: 800;
+        font-family: 'Manrope', sans-serif;
+        font-weight: 700;
         font-size: 1.25rem;
-        letter-spacing: 0.02em;
+        letter-spacing: 0;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
       }
-      header span { color: var(--gold); font-weight: 600; font-size: 0.95rem; }
+      header img { width: 48px; height: 48px; object-fit: contain; }
+      header span { font-weight: 600; font-size: 0.95rem; }
       main { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem; }
       h1 {
-        font-family: 'Playfair Display', Georgia, serif;
+        font-family: 'Manrope', sans-serif;
         font-size: 2.25rem;
-        color: var(--navy);
+        color: var(--petroleum);
         margin-bottom: 0.5rem;
       }
       .subtitle { color: var(--muted); font-size: 0.95rem; margin-bottom: 2.5rem; }
       p { margin-bottom: 1.25rem; }
-      a { color: var(--navy); text-decoration: underline; }
+      a { color: var(--petroleum); text-decoration: underline; overflow-wrap: anywhere; }
       footer {
-        border-top: 1px solid #e2e8f0;
+        border-top: 1px solid var(--border);
         text-align: center;
         padding: 2rem 1.5rem;
         color: var(--muted);
@@ -61,7 +70,7 @@
   </head>
   <body>
     <header>
-      <a href="/">LOGOS <span>Inteligência de Negócios</span></a>
+      <a href="/"><img src="/__l5e/assets-v1/6e367b95-0522-4a77-96c0-44d117020829/LOGOS-simbolo-colorida-negativa.svg" alt="Logos Inteligência de Negócios" /><span>Inteligência de Negócios</span></a>
     </header>
     <main>
       <h1>Política de Privacidade</h1>

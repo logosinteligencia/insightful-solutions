@@ -17,7 +17,7 @@ const ProcessSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+          <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
             Como trabalhamos
           </p>
           <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">

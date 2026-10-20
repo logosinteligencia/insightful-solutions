@@ -30,7 +30,7 @@ const ProductsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+          <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
             Produtos
           </p>
           <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">
@@ -48,19 +48,19 @@ const ProductsSection = () => {
               href={product.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative rounded-2xl border border-border bg-card p-8 hover:border-primary/30 hover:shadow-lg transition-all flex flex-col gap-4"
+              className="group relative rounded-lg border border-border bg-card p-8 hover:border-primary/30 hover:shadow-lg transition-all flex flex-col gap-4"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
             >
-              <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-t-2xl" />
+              <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg" />
 
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/15 transition-colors">
                   <BookOpen className="text-primary" size={22} />
                 </div>
-                <span className="text-[10px] font-bold tracking-wider uppercase text-primary bg-primary/10 px-3 py-1 rounded-full">
+                <span className="text-[10px] font-bold tracking-normal uppercase text-primary bg-primary/10 px-3 py-1 rounded-full">
                   {product.tag}
                 </span>
               </div>

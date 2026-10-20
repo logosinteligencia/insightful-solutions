@@ -1,4 +1,7 @@
 import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import principalLogo from "@/assets/LOGOS-principal-colorida.svg.asset.json";
+import symbolLogo from "@/assets/LOGOS-simbolo-colorida.svg.asset.json";
 import { Clock, Briefcase, Target } from "lucide-react";
 
 const stats = [
@@ -9,19 +12,17 @@ const stats = [
 
 const HeroSection = () => {
   return (
-    <section id="inicio" className="relative min-h-screen flex flex-col justify-center pt-20 pb-16 overflow-hidden">
-      {/* Decorative gradients */}
-      <div className="absolute -top-48 -right-48 w-[700px] h-[700px] bg-[radial-gradient(circle,hsl(var(--gold)/0.08)_0%,transparent_70%)] pointer-events-none" />
-      <div className="absolute -bottom-24 -left-24 w-[500px] h-[500px] bg-[radial-gradient(circle,hsl(var(--gold)/0.06)_0%,transparent_70%)] pointer-events-none" />
-
+    <section id="inicio" className="relative flex flex-col justify-center pt-28 pb-16 overflow-hidden">
       <div className="container relative z-10 mx-auto px-4 text-center">
+        <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="hidden lg:block w-[640px] h-auto mx-auto mb-8" fetchPriority="high" />
+        <img src={symbolLogo.url} alt="Logos Inteligência de Negócios" width={500} height={500} className="lg:hidden w-24 h-24 mx-auto mb-6" fetchPriority="high" />
         <motion.div
-          className="inline-flex items-center gap-2 bg-primary/10 border border-primary/25 text-primary text-xs font-semibold tracking-[0.12em] uppercase px-4 py-1.5 rounded-full mb-7"
+          className="inline-flex items-center gap-2 text-muted-foreground text-xs font-semibold tracking-normal uppercase px-4 py-1.5 rounded-full mb-7"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          ✦ Consultoria em Inteligência de Negócios
+          Consultoria em Inteligência de Negócios
         </motion.div>
 
         <motion.h1
@@ -32,7 +33,7 @@ const HeroSection = () => {
         >
           Dados que fazem sentido.
           <br />
-          Decisões que <span className="text-gradient-gold">geram resultado.</span>
+          Decisões que <span className="text-foreground">geram resultado.</span>
         </motion.h1>
 
         <motion.p
@@ -52,27 +53,27 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.3 }}
         >
-          <a
+          <Button asChild size="lg" variant="brand"><a
             href="https://wa.me/5541997117276"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:opacity-90 transition-all shadow-[0_0_30px_hsl(var(--gold)/0.25)] hover:shadow-[0_0_40px_hsl(var(--gold)/0.4)] hover:-translate-y-px text-base"
+            className="h-12 text-base font-semibold"
           >
             <span className="sm:hidden">Consultoria gratuita</span>
             <span className="hidden sm:inline">Quero uma consultoria gratuita</span>
-          </a>
-          <a
+          </a></Button>
+          <Button asChild size="lg" variant="outline"><a
             href="#produtos"
-            className="border border-border text-foreground px-8 py-3.5 rounded-full font-medium hover:bg-muted transition-colors text-base"
+            className="h-12 text-base border-foreground/20 bg-transparent text-foreground hover:bg-muted hover:text-foreground"
           >
             Ver produtos →
-          </a>
+          </a></Button>
         </motion.div>
       </div>
 
       {/* Stats section - separated and centered */}
       <motion.div
-        className="container relative z-10 mx-auto px-4 mt-20"
+        className="container relative z-10 mx-auto px-4 mt-14"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, delay: 0.5 }}
@@ -83,12 +84,12 @@ const HeroSection = () => {
             return (
               <div
                 key={s.label}
-                className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-card border border-border shadow-sm hover:shadow-md hover:border-primary/20 transition-all"
+                className="flex flex-col items-center gap-3 p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md hover:border-primary/20 transition-all"
               >
                 <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
                   <Icon className="w-5 h-5 text-primary" />
                 </div>
-                <span className="text-gradient-gold text-3xl font-display font-extrabold">
+                <span className="text-foreground text-3xl font-display font-bold">
                   {s.value}
                 </span>
                 <div className="text-sm text-muted-foreground">{s.label}</div>

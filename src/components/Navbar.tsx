@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoIcon from "@/assets/logo-icon.jpg";
+import logoIcon from "@/assets/LOGOS-simbolo-colorida.svg.asset.json";
+import { Button } from "@/components/ui/button";
 
 const navLinks = [
   { label: "Produtos", href: "#produtos" },
@@ -18,13 +19,8 @@ const Navbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-xl border-b border-border">
       <div className="container mx-auto flex items-center justify-between h-16 px-4">
         <a href="#inicio" className="flex items-center gap-3">
-          <img src={logoIcon} alt="Logos Inteligência de Negócios" className="h-10 w-10 rounded-lg object-cover" />
-          <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
-            <span className="text-foreground">LOGOS</span>
-            <span className="hidden sm:inline text-gradient-gold text-sm font-semibold">
-              {" "}Inteligência de Negócios
-            </span>
-          </span>
+          <img src={logoIcon.url} alt="Logos Inteligência de Negócios" className="h-10 w-10 object-contain" width={500} height={500} />
+          <span className="hidden sm:inline text-foreground text-sm font-semibold">Inteligência de Negócios</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -37,19 +33,19 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
-          <a
+          <Button asChild variant="brand"><a
             href="https://wa.me/5541997117276"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-gradient-gold text-primary-foreground px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity"
+            className="font-semibold"
           >
             Contato
-          </a>
+          </a></Button>
         </div>
 
-        <button className="md:hidden text-foreground" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? "Fechar menu" : "Abrir menu"}>
+        <Button variant="ghost" size="icon" className="md:hidden text-foreground" onClick={() => setIsOpen(!isOpen)} aria-expanded={isOpen} aria-label={isOpen ? "Fechar menu" : "Abrir menu"}>
           {isOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        </Button>
       </div>
 
       <AnimatePresence>
@@ -71,15 +67,15 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
-              <a
+              <Button asChild variant="brand"><a
                 href="https://wa.me/5541997117276"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsOpen(false)}
-                className="bg-gradient-gold text-primary-foreground px-5 py-2 rounded-full text-sm font-semibold text-center"
+                className="font-semibold text-center"
               >
                 Contato
-              </a>
+              </a></Button>
             </div>
           </motion.div>
         )}

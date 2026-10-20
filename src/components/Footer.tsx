@@ -1,15 +1,12 @@
-import logoIcon from "@/assets/logo-icon.jpg";
+import logoIcon from "@/assets/LOGOS-simbolo-colorida-negativa.svg.asset.json";
 
 const Footer = () => {
   return (
-    <footer className="py-8 border-t border-border bg-card">
+    <footer className="brand-inverse py-8 border-t border-border bg-background text-foreground">
       <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2">
-          <img src={logoIcon} alt="Logos Inteligência de Negócios" className="h-8 w-8 rounded-md object-cover" />
-          <span className="font-display text-lg font-extrabold tracking-wide leading-tight">
-            <span className="text-foreground">LOGOS</span>{" "}
-            <span className="text-gradient-gold text-sm font-semibold">Inteligência de Negócios</span>
-          </span>
+          <img src={logoIcon.url} alt="Logos Inteligência de Negócios" className="h-10 w-10 object-contain" width={500} height={500} />
+          <span className="text-sm font-semibold">Inteligência de Negócios</span>
         </a>
 
         <p className="text-sm text-muted-foreground">

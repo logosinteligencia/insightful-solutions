@@ -19,7 +19,7 @@ const PortfolioSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+          <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
             Veja na prática
           </p>
           <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">
@@ -39,14 +39,14 @@ const PortfolioSection = () => {
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative p-8 rounded-2xl bg-background border border-border hover:border-primary/30 hover:shadow-lg transition-all flex flex-col items-center text-center gap-4"
+                className="group relative p-8 rounded-lg bg-background border border-border hover:border-primary/30 hover:shadow-lg transition-all flex flex-col items-center text-center gap-4"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
               >
-                <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-t-2xl" />
-                <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/15 transition-colors">
+                <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg" />
+                <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/15 transition-colors">
                   <Icon className="text-primary" size={24} />
                 </div>
                 <h3 className="font-display font-bold text-base">{item.label}</h3>
