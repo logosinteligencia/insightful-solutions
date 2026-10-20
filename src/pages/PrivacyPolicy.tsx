@@ -6,10 +6,10 @@ const PrivacyPolicy = () => {
   return (
     <>
       <Helmet>
-        <title>Política de Privacidade | LOGOS Inteligência de Negócios</title>
+        <title>Política de Privacidade | Logos Inteligência de Negócios</title>
         <meta name="description" content="Leia a Política de Privacidade da LOGOS Inteligência de Negócios e saiba como tratamos seus dados pessoais." />
         <link rel="canonical" href="https://logosinteligencianegocios.com.br/politica-de-privacidade" />
-        <meta property="og:title" content="Política de Privacidade | LOGOS Inteligência de Negócios" />
+        <meta property="og:title" content="Política de Privacidade | Logos Inteligência de Negócios" />
         <meta property="og:description" content="Leia a Política de Privacidade da LOGOS Inteligência de Negócios." />
         <meta property="og:url" content="https://logosinteligencianegocios.com.br/politica-de-privacidade" />
         <meta property="og:type" content="website" />
