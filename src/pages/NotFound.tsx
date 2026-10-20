@@ -12,11 +12,11 @@ const NotFound = () => {
   return (
     <>
       <Helmet>
-        <title>Página não encontrada | LOGOS Inteligência de Negócios</title>
+        <title>Página não encontrada | Logos Inteligência de Negócios</title>
         <meta name="description" content="A página que você procura não existe ou foi movida. Volte ao site da LOGOS Inteligência de Negócios." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://logosinteligencianegocios.com.br${location.pathname}`} />
-        <meta property="og:title" content="Página não encontrada | LOGOS Inteligência de Negócios" />
+        <meta property="og:title" content="Página não encontrada | Logos Inteligência de Negócios" />
         <meta property="og:description" content="A página que você procura não existe ou foi movida." />
         <meta property="og:url" content={`https://logosinteligencianegocios.com.br${location.pathname}`} />
       </Helmet>
