@@ -26,8 +26,8 @@ const AboutSection = () => {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
@@ -60,9 +60,9 @@ const AboutSection = () => {
           </motion.div>
 
           <motion.div
-            className="border-l-2 border-copper pl-6 lg:pl-10"
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            className="min-w-0 border-l-2 border-copper pl-6 lg:pl-10"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             <div className="flex flex-col gap-6">

@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 const CTASection = () => {
   return (
-    <section id="contato" className="brand-inverse py-28 bg-background relative overflow-hidden text-center">
+    <section id="contato" className="brand-inverse py-28 bg-background text-foreground relative overflow-hidden text-center">
 
       <div className="container relative z-10 mx-auto px-4">
         <motion.div
