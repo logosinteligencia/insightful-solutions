@@ -36,7 +36,7 @@ const dores = [
 
 const DoresSection = () => {
   return (
-    <section className="py-24 bg-[hsl(220_40%_96%)] border-y border-border">
+    <section className="py-24 bg-section-soft border-y border-border">
       <div className="container mx-auto px-4">
         <motion.div
           className="mb-14"
@@ -44,7 +44,7 @@ const DoresSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+          <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
             Você se identifica?
           </p>
           <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">
@@ -59,13 +59,13 @@ const DoresSection = () => {
           {dores.map((d, i) => (
             <motion.div
               key={d.title}
-              className="p-7 rounded-2xl bg-background border border-border hover:border-primary/30 hover:bg-primary/[0.03] transition-all group"
+              className="p-7 rounded-lg bg-background border border-border hover:border-primary/30 hover:bg-primary/[0.03] transition-all group"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06 }}
             >
-              <div className="w-11 h-11 rounded-[10px] bg-primary/10 flex items-center justify-center mb-5">
+              <div className="w-11 h-11 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
                 <d.icon className="text-primary" size={20} />
               </div>
               <h3 className="font-display font-bold text-base mb-2">{d.title}</h3>

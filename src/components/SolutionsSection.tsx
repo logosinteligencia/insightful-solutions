@@ -55,7 +55,7 @@ const SolutionsSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+          <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
             O que fazemos
           </p>
           <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px]">
@@ -71,16 +71,16 @@ const SolutionsSection = () => {
           {services.map((s, i) => (
             <motion.div
               key={s.num}
-              className="relative p-8 rounded-2xl bg-card border border-border hover:border-primary/20 transition-all overflow-hidden group"
+              className="relative p-8 rounded-lg bg-card border border-border hover:border-primary/20 transition-all overflow-hidden group"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.07 }}
             >
               {/* Top accent line */}
-              <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity" />
 
-              <p className="font-display text-xs font-bold text-primary tracking-[0.1em] mb-4 opacity-70">
+              <p className="font-display text-xs font-bold text-primary tracking-normal mb-4 opacity-70">
                 {s.num} — {s.label}
               </p>
               <h3 className="font-display font-bold text-lg mb-3">{s.title}</h3>

@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
 import { Target, Handshake, Settings } from "lucide-react";
 
 const values = [
@@ -29,7 +30,7 @@ const AboutSection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <p className="text-xs font-bold tracking-[0.15em] uppercase text-primary mb-4">
+            <p className="text-xs font-bold tracking-normal uppercase text-primary mb-4">
               Quem está por trás
             </p>
             <h2 className="text-3xl sm:text-4xl font-display font-bold max-w-[640px] mb-6">
@@ -48,18 +49,18 @@ const AboutSection = () => {
               <strong className="text-foreground">Curitiba, PR</strong> — e atendo
               em todo o Brasil.
             </p>
-            <a
+            <Button asChild size="lg" variant="brand"><a
               href="https://wa.me/5541997117276"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-gradient-gold text-primary-foreground px-8 py-3.5 rounded-full font-bold hover:opacity-90 transition-all inline-block"
+              className="h-12 font-semibold"
             >
               Entrar em Contato →
-            </a>
+            </a></Button>
           </motion.div>
 
           <motion.div
-            className="bg-card border border-border rounded-2xl p-10"
+            className="border-l-2 border-copper pl-6 lg:pl-10"
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
