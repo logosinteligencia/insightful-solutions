@@ -13,7 +13,7 @@ const HeroSection = () => {
   return (
     <section id="inicio" className="relative flex flex-col justify-center pt-28 pb-16 overflow-hidden">
       <div className="container relative z-10 mx-auto px-4 text-center">
-        <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="w-[min(80vw,640px)] h-auto mx-auto mb-8" fetchPriority="high" />
+        <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="w-[min(72vw,520px)] h-auto mx-auto mb-8" fetchPriority="high" />
         <motion.div
           className="inline-flex items-center gap-2 text-muted-foreground text-xs font-semibold tracking-normal uppercase px-4 py-1.5 rounded-full mb-7"
           initial={{ opacity: 0, y: 20 }}
