@@ -13,8 +13,6 @@ const stats = [
 const HeroSection = () => {
   return (
     <section id="inicio" className="relative flex flex-col justify-center pt-28 pb-16 overflow-hidden">
-      <div className="absolute -bottom-24 -left-24 w-[500px] h-[500px] bg-[radial-gradient(circle,hsl(var(--gold)/0.06)_0%,transparent_70%)] pointer-events-none" />
-
       <div className="container relative z-10 mx-auto px-4 text-center">
         <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="hidden lg:block w-[640px] h-auto mx-auto mb-8" fetchPriority="high" />
         <img src={symbolLogo.url} alt="Logos Inteligência de Negócios" width={500} height={500} className="lg:hidden w-24 h-24 mx-auto mb-6" fetchPriority="high" />
