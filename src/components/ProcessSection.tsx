@@ -38,8 +38,8 @@ const ProcessSection = () => {
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
             >
-              <div className="w-14 h-14 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center mx-auto mb-5">
-                <span className="font-display font-extrabold text-lg text-primary">{s.num}</span>
+              <div className="w-14 h-14 rounded-full bg-copper/20 border border-copper/30 flex items-center justify-center mx-auto mb-5">
+                <span className="font-display font-extrabold text-lg text-petroleum">{s.num}</span>
               </div>
               <h3 className="font-display font-bold text-base mb-2">{s.title}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">{s.desc}</p>
