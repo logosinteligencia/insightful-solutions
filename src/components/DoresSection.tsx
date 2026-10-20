@@ -65,8 +65,8 @@ const DoresSection = () => {
               viewport={{ once: true }}
               transition={{ delay: i * 0.06 }}
             >
-              <div className="w-11 h-11 rounded-lg bg-primary/10 flex items-center justify-center mb-5">
-                <d.icon className="text-primary" size={20} />
+              <div className="w-11 h-11 rounded-lg bg-copper flex items-center justify-center mb-5">
+                <d.icon className="text-petroleum" size={20} />
               </div>
               <h3 className="font-display font-bold text-base mb-2">{d.title}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">{d.desc}</p>

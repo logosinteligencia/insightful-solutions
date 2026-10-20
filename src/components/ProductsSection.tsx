@@ -57,8 +57,8 @@ const ProductsSection = () => {
               <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg" />
 
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center group-hover:bg-primary/15 transition-colors">
-                  <BookOpen className="text-primary" size={22} />
+                <div className="w-12 h-12 rounded-xl bg-copper flex items-center justify-center group-hover:bg-copper/85 transition-colors">
+                  <BookOpen className="text-petroleum" size={22} />
                 </div>
                 <span className="text-[10px] font-bold tracking-normal uppercase text-primary bg-primary/10 px-3 py-1 rounded-full">
                   {product.tag}
