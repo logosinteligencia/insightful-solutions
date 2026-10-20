@@ -46,7 +46,7 @@ const PortfolioSection = () => {
                 transition={{ delay: i * 0.08 }}
               >
                 <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity rounded-t-lg" />
-                <div className="w-14 h-14 rounded-lg bg-copper/20 flex items-center justify-center group-hover:bg-copper/30 transition-colors">
+                <div className="w-14 h-14 rounded-lg bg-copper flex items-center justify-center group-hover:bg-copper/85 transition-colors">
                   <Icon className="text-petroleum" size={24} />
                 </div>
                 <h3 className="font-display font-bold text-base">{item.label}</h3>

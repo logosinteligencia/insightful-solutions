@@ -84,7 +84,7 @@ const HeroSection = () => {
                 key={s.label}
                 className="flex flex-col items-center gap-3 p-6 rounded-lg bg-card border border-border shadow-sm hover:shadow-md hover:border-primary/20 transition-all"
               >
-                <div className="w-10 h-10 rounded-full bg-copper/20 flex items-center justify-center">
+                <div className="w-10 h-10 rounded-full bg-copper flex items-center justify-center">
                   <Icon className="w-5 h-5 text-petroleum" />
                 </div>
                 <span className="text-foreground text-3xl font-display font-bold">
