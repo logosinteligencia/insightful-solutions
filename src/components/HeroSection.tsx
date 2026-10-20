@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import principalLogo from "@/assets/LOGOS-principal-colorida.svg.asset.json";
-import symbolLogo from "@/assets/LOGOS-simbolo-colorida.svg.asset.json";
 import { Clock, Briefcase, Target } from "lucide-react";
 
 const stats = [
@@ -14,8 +13,7 @@ const HeroSection = () => {
   return (
     <section id="inicio" className="relative flex flex-col justify-center pt-28 pb-16 overflow-hidden">
       <div className="container relative z-10 mx-auto px-4 text-center">
-        <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="hidden lg:block w-[640px] h-auto mx-auto mb-8" fetchPriority="high" />
-        <img src={symbolLogo.url} alt="Logos Inteligência de Negócios" width={500} height={500} className="lg:hidden w-24 h-24 mx-auto mb-6" fetchPriority="high" />
+        <img src={principalLogo.url} alt="Logos Inteligência de Negócios" width={1760} height={680} className="w-[min(80vw,640px)] h-auto mx-auto mb-8" fetchPriority="high" />
         <motion.div
           className="inline-flex items-center gap-2 text-muted-foreground text-xs font-semibold tracking-normal uppercase px-4 py-1.5 rounded-full mb-7"
           initial={{ opacity: 0, y: 20 }}
