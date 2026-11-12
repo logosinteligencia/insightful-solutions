@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import { ExternalLink, DollarSign, ShoppingCart, Users, Scale, TrendingUp, ChartNoAxesCombined } from "lucide-react";
+import { ExternalLink, HardHat, ShoppingCart, Users, Scale, TrendingUp, ChartNoAxesCombined } from "lucide-react";
 
 const portfolioItems = [
-  { label: "DRE", icon: DollarSign, url: "https://app.powerbi.com/view?r=eyJrIjoiNzdmODQxNmQtZjI1MC00ZGU5LThhOTktMDEyMTFlZWRkODQ5IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
+  { label: "Gestão de Obras", icon: HardHat, url: "https://app.powerbi.com/view?r=eyJrIjoiYzhmM2EzZGQtM2ZkNi00ODYwLWEzZGMtOGIzMGY1YzEyNGFiIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
   { label: "Gestão de Vendas", icon: ShoppingCart, url: "https://app.powerbi.com/view?r=eyJrIjoiMDU2YmIyZmItMmJlYy00NDE0LWExMTEtM2E1ZWU5MjQ1YzgyIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
   { label: "Gestão Jurídico", icon: Scale, url: "https://app.powerbi.com/view?r=eyJrIjoiZTAyMzllNDEtZTZlMy00MjBhLTkzOWEtYzFlZjRhY2U3ZTYwIiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
   { label: "Performance Comercial", icon: TrendingUp, url: "https://app.powerbi.com/view?r=eyJrIjoiYjU2ODhhOWQtMjc5Zi00NGQyLWExOTItZWJhNmZkZjA1OGQ3IiwidCI6IjUwYWFkM2NhLWFmZjQtNDYzYy04YzA2LTlhZThjNGNmZmRhNiJ9" },
