@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import laisPhoto from "@/assets/lais-hrynjcysyn.jpeg.asset.json";
+import laisPhoto from "@/assets/lais-hrynjcysyn.jpeg";
 
 const stats = [
   { value: "7+", label: "Anos de experiência" },
@@ -84,7 +84,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
         >
           <img
-            src={laisPhoto.url}
+            src={laisPhoto}
             alt="Laís Hrynjcysyn, fundadora da Logos Inteligência de Negócios"
             width={960}
             height={1280}

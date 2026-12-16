@@ -2,3 +2,5 @@
 - [x] Remover a frase promocional abaixo dos botões do contato final.
 - [x] Suavizar a transição entre o texto do topo e a foto com um degradê azul-petróleo.
 - [x] Conferir o topo, o contato final e a navegação em computador e celular.
+- [x] Mover as logos e a foto para arquivos locais e remover o uso de endereços externos.
+- [x] Reduzir a velocidade da faixa de serviços e verificar sua legibilidade.

@@ -1,7 +1,7 @@
 import { useState, type MouseEvent } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoFull from "@/assets/LOGOS-principal-colorida-negativa.png.asset.json";
+import logoFull from "@/assets/LOGOS-principal-colorida-negativa.png";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
@@ -28,7 +28,7 @@ const Navbar = () => {
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <a href="#inicio" className="flex items-center" aria-label="Logos Inteligência de Negócios — início">
           <img
-            src={logoFull.url}
+            src={logoFull}
             alt="Logos Inteligência de Negócios"
             className="h-9 w-auto sm:h-11"
             width={1744}

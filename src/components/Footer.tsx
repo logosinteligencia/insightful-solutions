@@ -1,11 +1,11 @@
-import logoIcon from "@/assets/LOGOS-simbolo-colorida-negativa.svg.asset.json";
+import logoIcon from "@/assets/LOGOS-simbolo-colorida-negativa.svg";
 
 const Footer = () => {
   return (
     <footer className="brand-inverse py-8 border-t border-border bg-background text-foreground">
       <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="#inicio" className="flex items-center gap-2">
-          <img src={logoIcon.url} alt="Logos Inteligência de Negócios" className="h-10 w-10 object-contain" width={500} height={500} />
+          <img src={logoIcon} alt="Logos Inteligência de Negócios" className="h-10 w-10 object-contain" width={500} height={500} />
           <span className="text-sm font-semibold">Inteligência de Negócios</span>
         </a>
 
