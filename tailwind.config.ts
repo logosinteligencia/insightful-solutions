@@ -88,7 +88,7 @@ export default {
           "0%, 100%": { opacity: "0.4" },
           "50%": { opacity: "1" },
         },
-        "service-scroll": {
+        "marquee": {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-50%)" },
         },
@@ -98,7 +98,7 @@ export default {
         "accordion-up": "accordion-up 0.2s ease-out",
         "float": "float 6s ease-in-out infinite",
         "pulse-gold": "pulse-gold 3s ease-in-out infinite",
-        "service-scroll": "service-scroll 180s linear infinite",
+        "marquee": "marquee 60s linear infinite",
       },
     },
   },

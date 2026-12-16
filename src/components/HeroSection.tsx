@@ -99,12 +99,12 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 overflow-hidden border-t border-foreground/10 bg-petroleum py-5" aria-label="Áreas de atuação">
-        <div className="flex w-max animate-service-scroll">
+        <div className="flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none">
           {[0, 1].map((group) => (
-            <div key={group} className="flex shrink-0 items-center" aria-hidden={group === 1}>
+            <div key={group} className="flex shrink-0 items-center gap-6 pr-6 sm:gap-8 sm:pr-8" aria-hidden={group === 1}>
               {marqueeItems.map((item) => (
-                <div key={`${group}-${item}`} className="flex shrink-0 items-center">
-                  <span className="px-6 text-xs font-semibold uppercase tracking-[0.12em] text-foreground sm:px-8">
+                <div key={`${group}-${item}`} className="flex shrink-0 items-center gap-6 sm:gap-8">
+                  <span className="whitespace-nowrap text-xs font-semibold uppercase tracking-[0.12em] text-foreground">
                     {item}
                   </span>
                   <span className="h-1.5 w-1.5 rounded-full bg-copper" aria-hidden="true" />
