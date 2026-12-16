@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
 
 const services = [
   {
@@ -67,37 +68,52 @@ const SolutionsSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="border-t border-border">
           {services.map((s, i) => (
-            <motion.div
+            <motion.article
               key={s.num}
-              className="relative p-8 rounded-lg bg-card border border-border hover:border-primary/20 transition-all overflow-hidden group"
+              className="group grid gap-5 border-b border-border py-8 md:grid-cols-[64px_minmax(0,1fr)] md:gap-7 lg:grid-cols-[80px_minmax(0,1fr)_260px] lg:py-10"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: i * 0.07 }}
+              transition={{ delay: i * 0.05 }}
             >
-              {/* Top accent line */}
-              <div className="absolute top-0 left-0 right-0 h-[3px] bg-copper opacity-0 group-hover:opacity-100 transition-opacity" />
+              <p className="font-display text-3xl font-bold text-copper lg:text-4xl">
+                {s.num}
+              </p>
 
-              <p className="font-display text-xs font-bold text-primary tracking-normal mb-4 opacity-70">
-                {s.num} — {s.label}
-              </p>
-              <h3 className="font-display font-bold text-lg mb-3">{s.title}</h3>
-              <p className="text-sm text-muted-foreground leading-relaxed mb-5">
-                {s.desc}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {s.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-xs px-3 py-1 rounded-full bg-muted border border-border text-muted-foreground"
-                  >
-                    {tag}
-                  </span>
-                ))}
+              <div>
+                <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.12em] text-primary/70">
+                  {s.label}
+                </p>
+                <h3 className="mb-3 font-display text-xl font-bold sm:text-2xl">{s.title}</h3>
+                <p className="max-w-[680px] text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  {s.desc}
+                </p>
               </div>
-            </motion.div>
+
+              <div className="flex flex-col items-start gap-5 md:col-start-2 lg:col-start-auto lg:justify-between">
+                <div className="flex flex-wrap gap-2">
+                  {s.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-border bg-muted px-3 py-1 text-xs text-muted-foreground"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href={`https://wa.me/5541997117276?text=${encodeURIComponent(`Olá, Laís! Gostaria de conversar sobre ${s.title}.`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Conversar no WhatsApp sobre ${s.title}`}
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-copper"
+                >
+                  Falar no WhatsApp <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
+              </div>
+            </motion.article>
           ))}
         </div>
       </div>
