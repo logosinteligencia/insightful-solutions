@@ -39,9 +39,6 @@ const CTASection = () => {
             </a></Button>
           </div>
 
-          <p className="mt-5 text-sm text-muted-foreground">
-            Sem compromisso. Sem script de vendas. Só uma boa conversa.
-          </p>
         </motion.div>
       </div>
     </section>

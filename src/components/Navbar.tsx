@@ -5,7 +5,6 @@ import logoIcon from "@/assets/LOGOS-simbolo-colorida-negativa.svg.asset.json";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { label: "Produtos", href: "#produtos" },
   { label: "Serviços", href: "#solucoes" },
   { label: "Como funciona", href: "#processo" },
   { label: "Portfólio", href: "#portfolio" },

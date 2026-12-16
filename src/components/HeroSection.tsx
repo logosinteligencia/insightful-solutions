@@ -58,10 +58,10 @@ const HeroSection = () => {
               </Button>
               <Button asChild size="lg" variant="outline">
                 <a
-                  href="#produtos"
+                  href="#solucoes"
                   className="h-12 border-foreground/30 bg-transparent px-6 text-base text-foreground hover:bg-foreground hover:text-petroleum"
                 >
-                  Ver produtos →
+                  Ver serviços →
                 </a>
               </Button>
             </div>
@@ -92,7 +92,7 @@ const HeroSection = () => {
             className="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-petroleum/25 via-transparent to-transparent lg:bg-gradient-to-r lg:from-petroleum/20 lg:via-transparent lg:to-transparent"
+            className="absolute inset-0 bg-gradient-to-t from-petroleum/25 via-transparent to-transparent lg:bg-gradient-to-r lg:from-petroleum lg:via-petroleum/40 lg:to-transparent"
             aria-hidden="true"
           />
         </motion.div>
