@@ -1,7 +1,7 @@
 import { useState, type MouseEvent } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logoIcon from "@/assets/LOGOS-simbolo-colorida-negativa.svg.asset.json";
+import logoFull from "@/assets/LOGOS-principal-colorida-negativa.png.asset.json";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
@@ -26,12 +26,15 @@ const Navbar = () => {
   return (
     <nav className="brand-inverse fixed left-0 right-0 top-0 z-50 border-b border-foreground/10 bg-background/95 text-foreground backdrop-blur-xl">
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
-        <a href="#inicio" className="flex items-center gap-3" aria-label="Logos Inteligência de Negócios — início">
-          <img src={logoIcon.url} alt="Logos Inteligência de Negócios" className="h-11 w-11 object-contain" width={500} height={500} />
-          <span className="flex flex-col gap-1 leading-none">
-            <span className="font-display text-lg font-bold">Logos</span>
-            <span className="hidden text-[10px] font-medium text-muted-foreground sm:inline">Inteligência de Negócios</span>
-          </span>
+        <a href="#inicio" className="flex items-center" aria-label="Logos Inteligência de Negócios — início">
+          <img
+            src={logoFull.url}
+            alt="Logos Inteligência de Negócios"
+            className="h-9 w-auto sm:h-11"
+            width={1744}
+            height={572}
+            loading="eager"
+          />
         </a>
 
         <div className="hidden items-center gap-7 md:flex">
